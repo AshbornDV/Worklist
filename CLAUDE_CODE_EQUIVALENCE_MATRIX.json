@@ -1,0 +1,128 @@
+{
+  "generated": "2026-11-22",
+  "source": "DSH v0.2.2-rc.5 capability inventory",
+  "plugin_count": 37,
+  "skill_collection_count": 1054,
+  "mappings": [
+    {
+      "dsh_tool": "@deepseek-ai/dsh-base",
+      "dsh_category": "core",
+      "claude_code_equivalent": "bash, terminal_open, terminal_read, terminal_send",
+      "functional_description": "Basic DSH runtime operations - shell execution, terminal control"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-web-app",
+      "dsh_category": "ui",
+      "claude_code_equivalent": "browser-use, web_fetch, web_search",
+      "functional_description": "Web application browsing and UI interaction"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-experimental-auto-review",
+      "dsh_category": "review",
+      "claude_code_equivalent": "code-review, review",
+      "functional_description": "Automated code review and quality assessment"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+      "dsh_category": "market",
+      "claude_code_equivalent": "plugin_manager, plugin_market",
+      "functional_description": "Plugin marketplace browsing and installation"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-experimental-forge-bundle",
+      "dsh_category": "scaffold",
+      "claude_code_equivalent": "gstack, skill, create_goal",
+      "functional_description": "Project scaffolding and skill generation"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-personalized-recommendations",
+      "dsh_category": "personalization",
+      "claude_code_equivalent": "skill, enhance-prompt",
+      "functional_description": "Personalized recommendations and prompt enhancement"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-experimental-inspector-profile",
+      "dsh_category": "debugging",
+      "claude_code_equivalent": "lsp, str_replace_editor, read",
+      "functional_description": "Profile inspection and debugging capabilities"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
+      "dsh_category": "translation",
+      "claude_code_equivalent": "skill, enhance-prompt",
+      "functional_description": "Chain-of-thought translation and reasoning"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-experimental-session-titles-bundle",
+      "dsh_category": "session",
+      "claude_code_equivalent": "session_event_read, session_event_search, session_trace",
+      "functional_description": "Session history tracking and title management"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+      "dsh_category": "skills",
+      "claude_code_equivalent": "skill, todo_write, working_directory",
+      "functional_description": "Skill badge management and workflow tracking"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-deepseek-chat-import",
+      "dsh_category": "import",
+      "claude_code_equivalent": "web_fetch, skill",
+      "functional_description": "DeepSeek chat import and migration"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-subagent-codex",
+      "dsh_category": "subagent",
+      "claude_code_equivalent": "subagent, subagent_fork, list_subagent_models",
+      "functional_description": "Subagent delegation and codex-based agents"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-subagent-claude-code",
+      "dsh_category": "subagent",
+      "claude_code_equivalent": "subagent, send_message, interrupt_agent",
+      "functional_description": "Claude Code-specific subagent orchestration"
+    },
+    {
+      "dsh_tool": "@deepseek-ai/dsh-experimental-voice-input-bundle",
+      "dsh_category": "input",
+      "claude_code_equivalent": "skill, enhance-prompt",
+      "functional_description": "Voice input processing and transcription"
+    },
+    {
+      "dsh_tool": "@adwmc/helm-d",
+      "dsh_category": "third-party",
+      "claude_code_equivalent": "terminal_read, bash, pwsh",
+      "functional_description": "Third-party Helm-d package manager integration"
+    }
+  ],
+  "categories": {
+    "core": ["@deepseek-ai/dsh-base"],
+    "ui": ["@deepseek-ai/dsh-web-app"],
+    "review": ["@deepseek-ai/dsh-experimental-auto-review"],
+    "market": ["@deepseek-ai/dsh-experimental-plugin-market-bundle"],
+    "scaffold": ["@deepseek-ai/dsh-experimental-forge-bundle"],
+    "personalization": ["@deepseek-ai/dsh-personalized-recommendations"],
+    "debugging": ["@deepseek-ai/dsh-experimental-inspector-profile"],
+    "translation": ["@deepseek-ai/dsh-experimental-cot-translation-bundle"],
+    "session": ["@deepseek-ai/dsh-experimental-session-titles-bundle"],
+    "skills": ["@deepseek-ai/dsh-experimental-badge-skill-bundle"],
+    "import": ["@deepseek-ai/dsh-deepseek-chat-import"],
+    "subagent": ["@deepseek-ai/dsh-subagent-codex", "@deepseek-ai/dsh-subagent-claude-code"],
+    "input": ["@deepseek-ai/dsh-experimental-voice-input-bundle"],
+    "third-party": ["@adwmc/helm-d"]
+  },
+  "claude_code_plugins_referenced": [
+    "bash", "terminal_open", "terminal_read", "terminal_send",
+    "browser-use", "web_fetch", "web_search",
+    "code-review", "review",
+    "plugin_manager", "plugin_market",
+    "gstack", "skill", "create_goal",
+    "enhance-prompt",
+    "lsp", "str_replace_editor", "read",
+    "session_event_read", "session_event_search", "session_trace",
+    "todo_write", "working_directory",
+    "subagent", "subagent_fork", "list_subagent_models",
+    "send_message", "interrupt_agent",
+    "codex"
+  ]
+}
